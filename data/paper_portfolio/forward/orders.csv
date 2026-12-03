@@ -247,3 +247,6 @@ ord_02740125049df80b,6d5d17384319579d,2026-12-02 16:16 ET,,QQQ,,SELL,MEDIUM,post
 ord_cf4cb66c1e244474,c9e06a1d7ff5b684,2026-12-03 08:01 ET,,SAIC,,WATCH,MEDIUM,pre-market,150.01,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_452a3b519d6fb1c2,04173c6c0e7bb052,2026-12-03 08:01 ET,,S,,WATCH,LOW,pre-market,25.63,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_fc0215332611a31e,219738229bbd7a48,2026-12-03 08:01 ET,,BTC,,SELL,MEDIUM,pre-market,51428.25,0.00,rejected,,,,asset excluded from v1,v2-aggressive
+ord_43d347bbd8ad8650,64d133841b81857f,2026-12-03 16:16 ET,,QQQ,,WATCH,MEDIUM,post-market,672.16,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_e722aa8d7d49da13,dcca81feb0f9b58b,2026-12-03 16:16 ET,,S,,WATCH,MEDIUM,post-market,26.58,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_5680b65286922e9f,2a2a590c6010de71,2026-12-03 16:16 ET,,BTC,,WATCH,LOW,post-market,52042.22,0.00,ignored,,,,WATCH does not transact,v2-aggressive
