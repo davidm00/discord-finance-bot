@@ -261,3 +261,6 @@ ord_b409b76e49ff3590,ec0a4358a7c731bb,2026-12-05 08:01 ET,2026-12-07,CRWD,BUY,BU
 ord_b62ad425226ba2f6,3c5e28623aad4466,2026-12-05 08:01 ET,,QQQ,,WATCH,LOW,weekly,654.41,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_af8ee06ba397af58,a19d51b6c00b0909,2026-12-05 08:01 ET,,TOL,,WATCH,MEDIUM,weekly,145.56,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_4e5fb438f4414a24,eeae9ed805520b39,2026-12-05 08:01 ET,,IBM,,HOLD,LOW,weekly,270.61,0.00,ignored,,,,HOLD does not transact,v2-aggressive
+ord_b1881acb2b2838a3,fe2ac105efb9e278,2026-12-07 08:01 ET,,XOM,,WATCH,MEDIUM,pre-market,162.30,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_3de651856367d065,42acb8e177497223,2026-12-07 08:01 ET,,NVDA,,WATCH,MEDIUM,pre-market,138.81,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_4cf0738403e05888,c4043fb9461d9801,2026-12-07 08:01 ET,,BTC,,SELL,MEDIUM,pre-market,46818.87,0.00,rejected,,,,asset excluded from v1,v2-aggressive
