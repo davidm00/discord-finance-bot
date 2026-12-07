@@ -257,10 +257,13 @@ ord_01b0547c48f5c3ff,b7a73bc19c679cf5,2026-12-04 16:16 ET,,QQQ,,WATCH,LOW,post-m
 ord_518fb8faf8e96b17,636b4ce920628d5f,2026-12-04 16:16 ET,,BTC,,WATCH,LOW,post-market,48240.89,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_773214876058dd54,9eef222666fbd5a0,2026-12-04 16:16 ET,,CRWD,,WATCH,LOW,post-market,267.31,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_207c046f807421d2,d1fd032dce0d48c1,2026-12-05 08:01 ET,,BTC,,WATCH,LOW,weekly,41474.04,0.00,ignored,,,,WATCH does not transact,v2-aggressive
-ord_b409b76e49ff3590,ec0a4358a7c731bb,2026-12-05 08:01 ET,2026-12-07,CRWD,BUY,BUY,MEDIUM,weekly,267.31,2031.94,pending,,,,eligible recommendation,v2-aggressive
+ord_b409b76e49ff3590,ec0a4358a7c731bb,2026-12-05 08:01 ET,2026-12-07,CRWD,BUY,BUY,MEDIUM,weekly,267.31,2031.94,filled,2026-12-07 09:30 ET,268.2791,7.573979,eligible recommendation,v2-aggressive
 ord_b62ad425226ba2f6,3c5e28623aad4466,2026-12-05 08:01 ET,,QQQ,,WATCH,LOW,weekly,654.41,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_af8ee06ba397af58,a19d51b6c00b0909,2026-12-05 08:01 ET,,TOL,,WATCH,MEDIUM,weekly,145.56,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_4e5fb438f4414a24,eeae9ed805520b39,2026-12-05 08:01 ET,,IBM,,HOLD,LOW,weekly,270.61,0.00,ignored,,,,HOLD does not transact,v2-aggressive
 ord_b1881acb2b2838a3,fe2ac105efb9e278,2026-12-07 08:01 ET,,XOM,,WATCH,MEDIUM,pre-market,162.30,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_3de651856367d065,42acb8e177497223,2026-12-07 08:01 ET,,NVDA,,WATCH,MEDIUM,pre-market,138.81,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_4cf0738403e05888,c4043fb9461d9801,2026-12-07 08:01 ET,,BTC,,SELL,MEDIUM,pre-market,46818.87,0.00,rejected,,,,asset excluded from v1,v2-aggressive
+ord_242aa882ffc8d259,9a6ccab0d2a3ee60,2026-12-07 16:16 ET,,QQQ,,SELL,MEDIUM,post-market,644.16,0.00,ignored,,,,SELL has no held long position,v2-aggressive
+ord_7c5a0443f4e886da,a225dfb3e2c8e094,2026-12-07 16:16 ET,,AVGO,,WATCH,MEDIUM,post-market,310.22,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_9256be240398f10e,4d2397593d2d015f,2026-12-07 16:16 ET,,BTC,,WATCH,MEDIUM,post-market,47597.71,0.00,ignored,,,,WATCH does not transact,v2-aggressive
