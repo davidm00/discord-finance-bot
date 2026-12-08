@@ -270,3 +270,6 @@ ord_9256be240398f10e,4d2397593d2d015f,2026-12-07 16:16 ET,,BTC,,WATCH,MEDIUM,pos
 ord_963c4666931433da,c9e2878307e58f41,2026-12-08 08:01 ET,,AZO,,WATCH,MEDIUM,pre-market,3237.06,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_d591c6a5a09899de,236bfa677b002fdc,2026-12-08 08:01 ET,,BTC,,WATCH,MEDIUM,pre-market,47580.26,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_63f726ebcfde953f,20e67a0aada570c7,2026-12-08 08:01 ET,,AVGO,,WATCH,MEDIUM,pre-market,310.22,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_2faaf77a31fe3299,4c04ad5dcb1283d9,2026-12-08 16:16 ET,,AVGO,,WATCH,MEDIUM,post-market,312.04,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_16244787dc864639,cb9834a464f1f5d7,2026-12-08 16:16 ET,,ADBE,,WATCH,LOW,post-market,220.58,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_f5222c2ac305ce7c,0b97ce7da4841e21,2026-12-08 16:16 ET,,BTC,,HOLD,MEDIUM,post-market,47482.14,0.00,ignored,,,,HOLD does not transact,v2-aggressive
