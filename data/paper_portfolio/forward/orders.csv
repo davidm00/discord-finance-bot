@@ -294,3 +294,6 @@ ord_ffd75f1d834bcc49,fb711c6d7bae65f5,2026-12-12 08:01 ET,,BTC,,SELL,MEDIUM,week
 ord_ec4762c815992bb1,0d90087ddcbe60e3,2026-12-14 08:01 ET,,ORCL,,WATCH,MEDIUM,pre-market,97.18,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_3fad17f97fe52869,f91808215cbcec4f,2026-12-14 08:01 ET,,GE,,WATCH,LOW,pre-market,346.19,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_365275ac2d3c1ef5,7b59092465243dd1,2026-12-14 08:01 ET,,XOM,,WATCH,MEDIUM,pre-market,152.54,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_9e1d3742aa42f76a,5b1e292d3a260d75,2026-12-14 16:16 ET,,ORCL,,WATCH,MEDIUM,post-market,98.62,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_f41b47f3c4b09b9b,a26ed17241cd7cc3,2026-12-14 16:16 ET,,QQQ,,WATCH,MEDIUM,post-market,631.80,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_f718c30196ae4c3c,93c1b97af11efb53,2026-12-14 16:16 ET,,MU,,WATCH,LOW,post-market,739.65,0.00,ignored,,,,WATCH does not transact,v2-aggressive
