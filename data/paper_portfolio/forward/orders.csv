@@ -300,3 +300,6 @@ ord_f718c30196ae4c3c,93c1b97af11efb53,2026-12-14 16:16 ET,,MU,,WATCH,LOW,post-ma
 ord_3cdd439c5d775d3a,3061e8fb3b91a507,2026-12-15 08:01 ET,,QQQ,,WATCH,MEDIUM,pre-market,631.80,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_0436cfe82c6ccf8f,5d80d0b71c5d53c1,2026-12-15 08:01 ET,,MU,,WATCH,MEDIUM,pre-market,739.65,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_ad69a06db3a1320f,0ee8b19ea0a5f360,2026-12-15 08:01 ET,,NKE,,WATCH,LOW,pre-market,34.52,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_9071fba0ad59a931,7b12c6601e3d2e48,2026-12-15 16:16 ET,,NKE,,WATCH,MEDIUM,post-market,33.80,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_599086882fcae235,491b57257ddeb9df,2026-12-15 16:16 ET,,MU,,WATCH,MEDIUM,post-market,743.26,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_1cccb764190c317b,cc175e82bd368c03,2026-12-15 16:16 ET,,QQQ,,SELL,MEDIUM,post-market,626.53,0.00,ignored,,,,SELL has no held long position,v2-aggressive
