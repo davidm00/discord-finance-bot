@@ -306,3 +306,6 @@ ord_1cccb764190c317b,cc175e82bd368c03,2026-12-15 16:16 ET,,QQQ,,SELL,MEDIUM,post
 ord_86a3956f4c677dcd,21c2d962f90da29d,2026-12-16 08:01 ET,,NKE,,WATCH,MEDIUM,pre-market,,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_eaa7fc8dd965e4d6,0cf09d85dbea6d6a,2026-12-16 08:01 ET,,MU,,WATCH,MEDIUM,pre-market,,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_0ed14d3cfbbdc44e,88dea13cd85466b2,2026-12-16 08:01 ET,,NVDA,,SELL,MEDIUM,pre-market,,0.00,rejected,,,,missing valid signal price,v2-aggressive
+ord_e92df6098e0ab265,85c6a58833276522,2026-12-16 16:16 ET,,NKE,,WATCH,MEDIUM,post-market,33.59,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_688230d59551bce6,c3631b95e956f239,2026-12-16 16:16 ET,,MU,,WATCH,MEDIUM,post-market,801.79,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_bfd74e5c0e52b611,809416449230a0d1,2026-12-16 16:16 ET,,XOM,,WATCH,LOW,post-market,146.74,0.00,ignored,,,,WATCH does not transact,v2-aggressive
