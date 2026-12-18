@@ -317,3 +317,6 @@ ord_52a455d8b8929ba2,014be9112fb443b9,2026-12-17 16:16 ET,,ACN,,WATCH,LOW,post-m
 ord_5058867da8fd99b0,9f9f064935dd2466,2026-12-18 08:01 ET,,XOM,,WATCH,LOW,pre-market,150.13,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_c03352a1fb2bcffb,961a38147da71aa6,2026-12-18 08:01 ET,,DRI,,WATCH,MEDIUM,pre-market,231.51,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_70ede5ba1862266c,f706e7f62689e9f1,2026-12-18 08:01 ET,,LMT,,WATCH,LOW,pre-market,582.65,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_0a04fc1743a7f4f5,9dd1c4a63131bd03,2026-12-18 16:16 ET,,XOM,,WATCH,MEDIUM,post-market,154.31,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_06e208282b5e9813,6cb89f9235db8ab2,2026-12-18 16:16 ET,,QQQ,,WATCH,MEDIUM,post-market,677.90,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_59c99c64dc4f11ec,64dc4d25ad4f5865,2026-12-18 16:16 ET,,CVX,,WATCH,LOW,post-market,200.57,0.00,ignored,,,,WATCH does not transact,v2-aggressive
