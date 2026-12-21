@@ -325,3 +325,5 @@ ord_de086133af3e34dd,e696e02d4cf0ccb3,2026-12-19 08:01 ET,,XOM,,WATCH,LOW,weekly
 ord_83d1ac1c909ba655,f3c289aa4e67dac0,2026-12-19 08:01 ET,,QQQ,,WATCH,MEDIUM,weekly,677.90,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_d18902e2c4606327,ec83beb30376a379,2026-12-19 08:01 ET,,CRWD,,WATCH,LOW,weekly,255.14,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_0c7fc288fbfdbe3c,47286b6c9afef250,2026-12-19 08:01 ET,,BTC,,WATCH,MEDIUM,weekly,47189.19,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_99cabbac8b5d60af,30e2a33a34fc7d13,2026-12-21 08:01 ET,,NVDA,,SELL,MEDIUM,pre-market,141.22,0.00,ignored,,,,SELL has no held long position,v2-aggressive
+ord_6a55477692a137c6,5976537f4715cb3d,2026-12-21 08:01 ET,,BTC,,SELL,MEDIUM,pre-market,45070.49,0.00,rejected,,,,asset excluded from v1,v2-aggressive
