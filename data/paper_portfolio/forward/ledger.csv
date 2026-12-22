@@ -13,3 +13,4 @@ evt_9d730b8ee237deae,2026-11-04 16:00 ET,STOP,risk_8f4faf4632669d46,c5e238e060e9
 evt_0418eadedf1a104d,2026-11-04 16:00 ET,STOP,risk_e46f6a10e49f9cc6,59bc0972fbbb2aac,MPC,4.801901,412.7999,1982.2242,4% stop loss,v2-aggressive
 evt_2bb0fc9914bbe972,2026-12-07 09:30 ET,BUY,ord_b409b76e49ff3590,ec0a4358a7c731bb,CRWD,7.573979,268.2791,-2031.9400,next eligible open with adverse slippage,v2-aggressive
 evt_3f66d07e702474b4,2026-12-07 16:00 ET,STOP,risk_4b650aaaa00d2227,ec0a4358a7c731bb,CRWD,7.573979,257.4192,1949.6873,4% stop loss,v2-aggressive
+evt_783b6d162c94c4e2,2026-12-22 09:30 ET,BUY,ord_781d2e4b2e7b6e2a,2892f444f5d13b33,XOM,12.694389,158.7693,-2015.4799,next eligible open with adverse slippage,v2-aggressive
