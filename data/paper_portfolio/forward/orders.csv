@@ -365,3 +365,6 @@ ord_b290b7132f3987e5,fba545d31f43b596,2026-12-29 08:01 ET,,BTC,,WATCH,LOW,pre-ma
 ord_1a92e3877daa81c8,46bb0029fd015aa4,2026-12-29 16:16 ET,,PLTR,,WATCH,LOW,post-market,208.53,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_4d6d31d506eabc5a,4ca13f4fe0064972,2026-12-29 16:16 ET,,BTC,,WATCH,MEDIUM,post-market,47992.53,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_891b7f09be57deb8,20c1da212c162c93,2026-12-29 16:16 ET,,QQQ,,SELL,MEDIUM,post-market,674.72,0.00,ignored,,,,SELL has no held long position,v2-aggressive
+ord_36842bfff204bb99,934f2687fef7b6db,2026-12-30 08:01 ET,,QQQ,,SELL,MEDIUM,pre-market,674.72,0.00,ignored,,,,SELL has no held long position,v2-aggressive
+ord_519ef07cb213c9a3,f391b871afd2415c,2026-12-30 08:01 ET,2026-12-30,ASML,BUY,BUY,MEDIUM,pre-market,1375.28,2018.80,pending,,,,eligible recommendation,v2-aggressive
+ord_df23bb740bb1299d,7b7868c79faa4d7f,2026-12-30 08:01 ET,,ZEC,,WATCH,LOW,pre-market,,0.00,ignored,,,,WATCH does not transact,v2-aggressive
