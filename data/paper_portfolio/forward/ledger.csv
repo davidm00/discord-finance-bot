@@ -15,3 +15,4 @@ evt_2bb0fc9914bbe972,2026-12-07 09:30 ET,BUY,ord_b409b76e49ff3590,ec0a4358a7c731
 evt_3f66d07e702474b4,2026-12-07 16:00 ET,STOP,risk_4b650aaaa00d2227,ec0a4358a7c731bb,CRWD,7.573979,257.4192,1949.6873,4% stop loss,v2-aggressive
 evt_783b6d162c94c4e2,2026-12-22 09:30 ET,BUY,ord_781d2e4b2e7b6e2a,2892f444f5d13b33,XOM,12.694389,158.7693,-2015.4799,next eligible open with adverse slippage,v2-aggressive
 evt_ccdb41cf62d72e78,2026-12-28 09:30 ET,BUY,ord_cf8c5c524342151d,16cf74572f33313c,RTX,9.494288,212.6563,-2019.0199,next eligible open with adverse slippage,v2-aggressive
+evt_0f597ffdda45d9ed,2026-12-30 09:30 ET,BUY,ord_519ef07cb213c9a3,f391b871afd2415c,ASML,1.459333,1383.3714,-2018.7995,next eligible open with adverse slippage,v2-aggressive
