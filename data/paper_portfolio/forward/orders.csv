@@ -371,3 +371,6 @@ ord_df23bb740bb1299d,7b7868c79faa4d7f,2026-12-30 08:01 ET,,ZEC,,WATCH,LOW,pre-ma
 ord_3421e6c674d086cc,7d3ad4f594a57f7c,2026-12-30 16:16 ET,,QQQ,,SELL,MEDIUM,post-market,669.63,0.00,ignored,,,,SELL has no held long position,v2-aggressive
 ord_2b6a3b44e719708c,c96764194db1baf3,2026-12-30 16:16 ET,,ZEC,,WATCH,LOW,post-market,,0.00,ignored,,,,WATCH does not transact,v2-aggressive
 ord_b82712dd261f893c,a53c5ea1991efb46,2026-12-30 16:16 ET,,XOM,,WATCH,MEDIUM,post-market,161.78,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_42f0f5b1d2d9699f,980303ab45f31670,2026-12-31 08:01 ET,,XOM,,BUY,MEDIUM,pre-market,161.81,0.00,ignored,,,,position or BUY order already exists,v2-aggressive
+ord_e3be05d7fee0a2a3,2797407aafe7f8ca,2026-12-31 08:01 ET,,CVX,,BUY,MEDIUM,pre-market,213.12,0.00,rejected,,,,maximum gross exposure reached,v2-aggressive
+ord_6d7a9e627775cac3,f1f11100ed9d9e45,2026-12-31 08:01 ET,,ZEC,,WATCH,LOW,pre-market,,0.00,ignored,,,,WATCH does not transact,v2-aggressive
