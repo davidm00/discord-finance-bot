@@ -377,3 +377,8 @@ ord_6d7a9e627775cac3,f1f11100ed9d9e45,2026-12-31 08:01 ET,,ZEC,,WATCH,LOW,pre-ma
 ord_247a82eee2cacf8a,49cd9e3cea49f6a0,2026-12-31 16:16 ET,,XOM,,BUY,MEDIUM,post-market,163.51,0.00,ignored,,,,position or BUY order already exists,v2-aggressive
 ord_6e6dd7489eb091e3,15e3227e24d7f418,2026-12-31 16:16 ET,2027-01-04,CVX,BUY,BUY,MEDIUM,post-market,215.73,2010.10,pending,,,,eligible recommendation,v2-aggressive
 ord_f66ec4d582162508,d5f03d2f9b5605cb,2026-12-31 16:16 ET,,CRWD,,WATCH,LOW,post-market,269.57,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_47f4590107da1c98,a5f1f9ceb2f619de,2027-01-02 08:01 ET,,XOM,,BUY,MEDIUM,weekly,163.73,0.00,ignored,,,,position or BUY order already exists,v2-aggressive
+ord_cd1488cf7bfce401,fd0f4306eac91d6b,2027-01-02 08:01 ET,,CVX,,BUY,MEDIUM,weekly,215.87,0.00,ignored,,,,position or BUY order already exists,v2-aggressive
+ord_a5fe13f7156456d6,9faf4fa5d4a319ea,2027-01-02 08:01 ET,,LMT,,WATCH,LOW,weekly,628.87,0.00,ignored,,,,WATCH does not transact,v2-aggressive
+ord_98e78c67663732fb,72f4568ef59723ff,2027-01-02 08:01 ET,,QQQ,,SELL,MEDIUM,weekly,662.52,0.00,ignored,,,,SELL has no held long position,v2-aggressive
+ord_33f0fe33e2d05d09,1eaf8914539cb12c,2027-01-02 08:01 ET,,BTC,,WATCH,LOW,weekly,46950.45,0.00,ignored,,,,WATCH does not transact,v2-aggressive
